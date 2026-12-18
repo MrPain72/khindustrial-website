@@ -109,3 +109,13 @@
 .home-projects{padding-bottom:50px}
 }
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+/* Click-to-load project video, without third-party requests before activation. */
+.tj-video-grid{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:40px;align-items:center}
+.tj-video-link{color:#284638;text-decoration:underline;text-underline-offset:4px;font-weight:700}
+.tj-video{aspect-ratio:16/9;min-width:0;background:#18382d;border-radius:12px;overflow:hidden}
+.tj-video-placeholder{height:100%;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:24px}
+.tj-video-placeholder p{font-size:.88rem;color:#e3eada;max-width:320px;margin:12px 0 0}
+.tj-video iframe{display:block;width:100%;height:100%;border:0}
+.tj-video button[hidden]{display:none}
+@media(max-width:900px){.tj-video-grid{grid-template-columns:1fr;gap:22px}}
