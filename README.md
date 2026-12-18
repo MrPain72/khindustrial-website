@@ -2,11 +2,12 @@
 
 Staattinen, responsiivinen GitHub Pages -sivusto osoitteelle `khindustrial.com`.
 
-Sivusto esittelee KH INDUSTRIALin harraste- ja kehityspohjaisia ohjelmistoprojekteja. Tärkein nykyinen projekti on KH DISC GOLF – FAMILY & FRIENDS. Varsinaista kaupallista yritystoimintaa ei ole vielä aloitettu.
+Sivusto esittelee KH INDUSTRIALin harraste- ja kehityspohjaisia ohjelmistoprojekteja. Sivusto esittelee KH Tassunjäljet- ja KH DISC GOLF – FAMILY & FRIENDS -projekteja. Varsinaista kaupallista yritystoimintaa ei ole vielä aloitettu.
 
 ## Julkinen rakenne
 
-- `/` – ohjelmistoprojektien etusivu
+- `/` ja `/en/` – ohjelmistoprojektien etusivu (FI/EN)
+- `/kh-tassunjaljet/` ja `/en/kh-tassunjaljet/` – KH Tassunjäljet (FI/EN)
 - `/kh-disc-golf/` – KH DISC GOLF – FAMILY & FRIENDS
 - `/kh-disc-golf/updates/` – päivitykset ja versiohistoria
 - `/kh-disc-golf/privacy/` – sovelluksen tietosuojaseloste
@@ -14,6 +15,10 @@ Sivusto esittelee KH INDUSTRIALin harraste- ja kehityspohjaisia ohjelmistoprojek
 - `robots.txt`
 - `sitemap.xml`
 - `CNAME` – GitHub Pages -custom domain
+
+## KH Tassunjäljet -sisällön päivitys
+
+Päivitä molemmat kieliversiot rinnakkain. Erota kehitysversiossa käytettävät ja testattavat toiminnot suunnitelluista. Tarkista tilannetieto ennen julkaisua; käytä vain julkaistavaksi hyväksyttyä kuva- ja tekstiaineistoa.
 
 ## Yhteys
 

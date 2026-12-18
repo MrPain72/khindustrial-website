@@ -30,14 +30,14 @@ if (releaseRoot && Array.isArray(window.KH_DISC_GOLF_RELEASES)) {
 
   const makeList = (title, items) => {
     if (!Array.isArray(items) || items.length === 0) return '';
-    return `<div><h4>${title}</h4><ul>${items.map(item => `<li>${item}</li>`).join('')}</ul></div>`;
+    return `<div><h3>${title}</h3><ul>${items.map(item => `<li>${item}</li>`).join('')}</ul></div>`;
   };
 
   releaseRoot.innerHTML = releases.map(release => `
     <article class="release-card${release.current ? ' current' : ''}">
       <div class="release-heading">
         <div>
-          <h3>${labels.version} ${release.version}</h3>
+          <h2>${labels.version} ${release.version}</h2>
           <div class="release-meta">${release.date ? new Intl.DateTimeFormat(labels.locale, { dateStyle: 'long' }).format(new Date(`${release.date}T12:00:00`)) : release.dateLabel}</div>
         </div>
         <span class="release-status">${release.status}</span>

@@ -116,11 +116,11 @@ h3{font-size:1.25rem;margin-bottom:10px}
 .release-card{padding:28px;border:1px solid var(--line);border-radius:18px;background:linear-gradient(180deg,rgba(16,31,51,.96),rgba(12,25,42,.9))}
 .release-card.current{border-color:var(--accent);box-shadow:0 0 0 1px rgba(255,138,31,.12)}
 .release-heading{display:flex;align-items:flex-start;justify-content:space-between;gap:18px;flex-wrap:wrap;margin-bottom:16px}
-.release-heading h3{margin:0;font-size:1.45rem}
+.release-heading h2{margin:0;font-size:1.45rem}
 .release-meta{color:var(--muted);font-size:.94rem}
 .release-status{padding:5px 9px;border:1px solid #694420;border-radius:999px;color:var(--accent-soft);background:rgba(255,138,31,.1);font-size:.82rem;font-weight:700}
 .release-columns{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px;margin-top:20px}
-.release-columns h4{margin:0 0 8px;color:var(--accent-soft)}
+.release-columns h3{font-size:1rem;margin:0 0 8px;color:var(--accent-soft)}
 .release-columns ul{margin:0;padding-left:20px;color:var(--muted)}
 .course-guide{margin-top:34px;padding:28px;border:1px solid var(--line);border-radius:18px;background:rgba(255,255,255,.025)}
 .course-guide ol{padding-left:22px;color:var(--muted)}
@@ -158,3 +158,14 @@ code{background:#101f33;padding:.15em .35em;border-radius:5px}
   .hero{padding:82px 0 64px}
   h1{font-size:clamp(2.5rem,13vw,4rem)}
 }
+
+.site-footer .visits{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 18px;font-size:.86rem;margin-top:14px;line-height:1.55}
+.visits output{font-variant-numeric:tabular-nums;font-weight:600}
+.visits details{min-width:0;max-width:70ch}
+.visits summary,.visits button{cursor:pointer;color:inherit;text-decoration:underline;text-underline-offset:3px;padding:6px 0}
+.visits button{background:none;border:0;font:inherit}
+.visits button[hidden]{display:none}
+.visits [data-status]{margin-right:12px}
+.visits :focus-visible{outline:2px solid currentColor;outline-offset:3px}
+
+html[lang="fi"] #testing h2{hyphens:auto;overflow-wrap:anywhere}
