@@ -119,3 +119,92 @@
 .tj-video iframe{display:block;width:100%;height:100%;border:0}
 .tj-video button[hidden]{display:none}
 @media(max-width:900px){.tj-video-grid{grid-template-columns:1fr;gap:22px}}
+
+.journey>img,.memories img,.companions img,.song img{display:block;width:100%;height:auto;border-radius:14px}
+.journey>img{margin-bottom:20px}
+.memories,.companions,.song{display:grid;gap:24px;margin-top:44px;align-items:center}
+.memories{grid-template-columns:repeat(3,minmax(0,1fr))}
+.memories figure{margin:0}
+.memories img{aspect-ratio:2;object-fit:cover}
+.memories figcaption{font-size:.95rem;color:#315b44;margin-top:10px;font-weight:600}
+.companions,.song{grid-template-columns:1fr 1fr;gap:5%}
+.companions p{font:1.55rem/1.5 Georgia,serif;color:#254631}
+.song{background:#163b2d;color:white;padding:clamp(18px,3vw,40px);border-radius:20px;scroll-margin-top:100px}
+.song small{letter-spacing:.16em;color:#e3c697}
+.tj-page .song h2{color:white;font-size:clamp(1.45rem,3vw,2.1rem);margin:10px 0 22px}
+.song audio{display:block;width:100%;min-width:0}
+@media(max-width:740px){.memories,.companions,.song{grid-template-columns:minmax(0,1fr);gap:20px}.companions p{font-size:1.25rem}.journey{padding:18px}}
+
+.tj-page .tj-hero{padding:clamp(28px,4vw,60px) 0}
+.tj-product{display:flex;align-items:center;gap:14px}
+.tj-product img{background:#fffcf1;border-radius:50%;padding:5px}
+.tj-page .tj-editorial>p{font-size:1.12rem;line-height:1.7}
+.verbs{font:clamp(1.35rem,3vw,2.4rem)/1.5 Georgia,serif;color:#21503c;border-top:1px solid #acbcad;padding-top:24px;margin-bottom:0}
+.life-list,.moments,.book-note{margin:32px 0 0}
+.life-list div{display:grid;grid-template-columns:34% 1fr;gap:24px;padding:18px 0;border-top:1px solid #becbbf}
+.life-list dt, .moments summary{color:#204932;font-weight:700}
+.life-list dd{margin:0;line-height:1.65}
+.book-note{padding:clamp(18px,4vw,44px);border-left:4px solid #ae873c;background:#fffdf6;color:#203e30}
+.book-note p,.moments p{max-width:72ch;line-height:1.7}
+.moments details{border-top:1px solid #becbbf}
+.moments summary{cursor:pointer;padding:18px 0}
+.tj-page :focus-visible{outline:3px solid #b47616;outline-offset:3px;box-shadow:0 0 0 3px white}
+.tj-video-placeholder{background:linear-gradient(#09190e55,#051509ed),url(/assets/story/together.webp) center/cover}
+.tj-page .tj-video-placeholder p{color:white;background:#102b20;padding:4px;border-radius:5px}
+.tj-page section[id]{scroll-margin-top:85px}
+@media(max-width:740px){.life-list div{grid-template-columns:1fr;gap:6px}.tj-jump .wrap{gap:8px 16px}.tj-product img{width:62px;height:62px}.tj-page .tj-video-placeholder{padding:6px}.tj-page .tj-video-placeholder p{font-size:.8rem;margin-top:6px}}
+
+.screen{margin:30px auto 0;max-width:fit-content}
+.screen a{display:block;color:#214a36;text-decoration:underline;font-weight:700}
+.screen img{display:block;width:100%;height:auto;border-radius:10px;border:1px solid #becbbf}
+.screen span{display:block;margin:10px 0 3px}
+.screen small{display:block;color:#496253;margin-top:4px}
+.screen-pair{display:grid;grid-template-columns:1fr 1fr;gap:26px;align-items:end}
+.devices{display:flex;gap:18px;color:#24513a;margin-bottom:16px}
+.tj-interest .follow{grid-column:1/-1;font:clamp(1.45rem,3vw,2.4rem)/1.3 Georgia,serif;color:#fff4d5;margin:0;border-top:1px solid #799486;padding-top:24px}
+#zoom{border:none;border-radius:14px;padding:0;max-width:94vw;background:#fffdf6;color:#183825}
+#zoom::backdrop{background:#071911d9}
+#zoom>div:first-child{display:flex;align-items:center;gap:8px;padding:12px}
+#zoom strong{margin-right:auto}
+#zoom button{font:inherit;background:#173f30;color:white;padding:10px;border:0;border-radius:6px;cursor:pointer;white-space:nowrap}
+#zoom .pan{max-width:94vw;max-height:68vh;overflow:auto}
+#zoom img{display:block;width:min(94vw,900px);max-width:none;height:auto}
+@media(max-width:700px){.screen-pair{display:block}.screen{max-width:100%}#zoom strong{font-size:.8rem}}
+
+.topic{max-width:760px;margin:42px auto 20px;line-height:1.7}
+.topic h3,.sample summary{color:#1d4634}
+.sample summary{font-weight:bold;cursor:pointer;padding:20px 0}
+.sample{max-width:684px;margin:16px auto}
+.tj-page .screen{max-width:100%;width:fit-content}
+.tj-page .screen img{box-shadow:0 6px 24px #132f2410}
+.screen-pair{align-items:center;grid-template-columns:repeat(2,minmax(0,1fr))}
+.tj-page .screen figcaption{line-height:1.5}
+#zoom img{width:min(94vw,1300px)}
+#zoom .pan{max-height:76vh}
+#zoom:has(img[style*="width"]) {width:94vw}
+body:has(#zoom[open]){overflow:hidden}
+
+.tj-page main [id]{scroll-margin-top:85px}
+.track-time{display:block;color:#fffcf1;margin-top:6px;font-size:.95rem;font-variant-numeric:tabular-nums}
+#zoom button{min-width:44px;min-height:44px}
+#zoom button:disabled{background:#51675d}
+#zoom .pan{overscroll-behavior:contain}
+#zoom img{cursor:zoom-in}
+@media(prefers-reduced-motion:reduce){html:has(.tj-page){scroll-behavior:auto}}
+.topic-gallery>div{display:flex;align-items:center;justify-content:space-between;gap:4px;margin-top:24px;color:#18382d;font-size:.9rem}
+.topic-gallery button{min-height:44px;background:#1d4133;color:white;font:inherit;border:0;border-radius:10px;padding:8px 12px;cursor:pointer}
+.topic-gallery .screen[hidden]{display:none}
+@media(max-width:800px){
+ .tj-page .tj-section{padding:45px 0}
+ .tj-page .tj-interest{padding:38px 0}
+ .tj-page .tj-editorial,.tj-page .tj-interest-grid,.tj-page .tj-hero-grid{row-gap:22px}
+ .tj-page .topic,.tj-page .memories,.tj-page .companions,.tj-page .song{margin-top:32px}
+ .tj-page .book-note,.tj-page .moments,.tj-page .life-list,.tj-page .screen{margin-top:24px}
+ .topic-gallery .screen{margin:12px auto 0;width:100%}
+ .topic-gallery .screen img{height:auto;max-height:clamp(260px,80vw,420px);object-fit:contain;background:#fff;border-radius:10px}
+ .topic-gallery figcaption{line-height:1.5}
+ .topic-gallery .screen span{display:inline-flex;align-items:center;min-height:44px;margin:0}
+ #zoom>div:first-child{padding:8px;gap:5px}
+ #zoom strong{font-size:.77rem;line-height:1.2}
+}
+@media(max-width:600px){.tj-page .tj-section{padding:36px 0}}
