@@ -1,0 +1,104 @@
+/* Scoped to the home feature and the new Tassunjäljet sections. */
+.kh-home .home-intro{padding:42px 0 30px}
+.kh-home .home-intro h1{font-size:clamp(2rem,3.8vw,3.3rem);max-width:none;letter-spacing:-.03em;margin-bottom:12px}
+.kh-home .home-intro .lead{max-width:90ch;font-size:1.04rem;margin:0}
+.kh-home .home-project-grid{grid-template-columns:100%;gap:34px}
+.trail-entry{background:#122f27;overflow:hidden;border:1px solid #3c574c;border-radius:20px;color:#fffbef}
+.trail-landscape{position:relative;isolation:isolate}
+.trail-forest{position:absolute;inset:0 0 0 auto;width:75%;height:100%;object-fit:cover;object-position:85% 50%;z-index:-2}
+.trail-landscape:before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#102f26 26%,#102f26f5 34%,#102f2694 52%,transparent 73%);z-index:-1}
+.trail-copy{padding:clamp(30px,4vw,60px);max-width:630px}
+.trail-brand,.trail-label{display:flex;align-items:center;gap:14px;font-size:.78rem;text-transform:uppercase;letter-spacing:.13em;font-weight:750}
+.trail-brand{color:#f3dfb2}
+.trail-brand img{height:55px;width:55px}
+.trail-entry h2{font:normal clamp(3rem,5.6vw,5rem)/1.08 Georgia,serif;letter-spacing:-.044em;margin:19px 0 9px}
+.trail-motto{font:italic clamp(1.34rem,2.1vw,1.8rem)/1.25 Georgia,serif;color:#f8deb0;margin:0}
+.trail-copy p:not(.trail-motto){max-width:44ch;font-size:1.07rem;margin:20px 0 26px;color:#f9f8ef}
+.trail-link{display:inline-flex;align-items:center;justify-content:center;text-align:center;gap:16px;background:#ffe4ad;color:#14372b;border-radius:8px;min-height:48px;padding:12px 21px;font-weight:750}
+.trail-link:hover,.tj-page main .trail-link:hover{background:#fff;color:#103225}
+.trail-tiles{display:grid;grid-template-columns:repeat(4,1fr);padding:20px;gap:16px;background:#f5f0e4}
+.trail-tiles a{display:block;color:#193e30;font:normal clamp(1.05rem,1.65vw,1.38rem)/1.2 Georgia,serif}
+.trail-tiles img{width:100%;height:auto;aspect-ratio:2.1;object-fit:cover;border-radius:8px;display:block}
+.trail-tiles span{display:flex;justify-content:space-between;align-items:center;padding:13px 2px 3px;gap:6px}
+.trail-tiles span:after{content:"↗";font:1rem system-ui;color:#926339}
+.trail-tiles a:hover span,.trail-gift:hover h3{text-decoration:underline;text-underline-offset:5px}
+.trail-gift{display:flex;align-items:center;gap:30px;padding:24px 36px;background:#204838;color:#f8f2df}
+.trail-gift:hover{color:white;background:#295240}
+.trail-gift img{width:145px;height:auto;transform:rotate(-4deg);box-shadow:0 4px 12px #11241e70}
+.trail-gift h3{margin:5px 0;font:normal 1.8rem/1.1 Georgia,serif}
+.trail-gift b{font-size:1.7rem;margin-left:auto}
+.trail-label,.tj-page .trail-label{color:#875124;margin:0 0 12px}
+.trail-gift .trail-label,.trail-studio .trail-label{color:#ffdc9a;margin-bottom:7px}
+.tj-page .tj-hero{padding-block:58px}
+.tj-page .tj-hero h1{font-size:clamp(2.6rem,5vw,4.7rem)}
+.tj-jump .wrap{gap:8px 19px}
+.trail-studio{background:linear-gradient(120deg,#102d25,#214f3a);color:#fff9eb}
+.trail-studio p,.trail-studio .screen small{color:#e2edde}
+.trail-studio-grid,.trail-training,.trail-calendar{display:grid;grid-template-columns:minmax(0,.92fr) minmax(0,1.08fr);align-items:center;gap:clamp(30px,5vw,76px)}
+.trail-studio-grid p,.trail-calendar p,.trail-training p{font-size:1.07rem;line-height:1.7}
+.trail-studio-grid p.trail-label,.trail-calendar p.trail-label,.trail-training p.trail-label{font-size:.8rem}
+.trail-studio .trail-link{margin-top:12px}
+.tj-page .trail-studio .screen,.tj-page .trail-pages .screen{margin:0;width:100%}
+.trail-studio .screen img{box-shadow:0 18px 34px #00170940}
+.trail-studio .screen a,.tj-page main .trail-studio .screen a:hover{color:#ffe5b5}
+.trail-studio .screen span{display:inline-block}
+.trail-studio figcaption{font-size:.93rem}
+.trail-tools{margin:42px 0 0;display:grid;grid-template-columns:repeat(3,1fr);gap:38px;border-top:1px solid #ffffff50;padding-top:32px}
+.trail-tools h3{font:normal 1.48rem/1.2 Georgia,serif;color:#f9e3b8}
+.trail-gallery{background:#faf6eb;border-radius:10px;padding:14px 5%;display:flex;justify-content:space-around;align-items:center;margin-top:22px}
+.trail-gallery img{width:17%;height:auto;max-width:138px}
+.trail-paper{background:#f4eddd}
+.trail-pages{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.trail-pages .screen:first-child{grid-column:1/-1}
+.trail-pages .screen a{position:relative;display:block}
+.trail-pages .screen img{border-radius:3px}
+.trail-pages .screen span,.trail-pages .screen small{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}
+.trail-pages .screen figcaption{text-align:center;font-size:.92rem;padding-top:7px}
+.trail-downloads{display:flex;flex-direction:column;align-items:flex-start;gap:15px;margin-block:28px}
+.trail-downloads .trail-link{background:#1b4636;color:#fff}
+.tj-page main .trail-downloads .trail-link:hover{background:#295f47;color:#fff}
+.trail-downloads a+a,.trail-paper summary{cursor:pointer;text-decoration:underline;text-underline-offset:4px;font-weight:650}
+.trail-paper blockquote{margin:20px 0;font:italic 1.14rem/1.4 Georgia,serif}
+.trail-training>img{width:100%;height:auto;border-radius:12px}
+#arki .trail-training{margin-top:35px}
+#haku .screen-pair,.tj-page #ruoka .screen-pair{max-width:930px;margin:auto}
+#hoito .screen{max-width:720px}
+@media(max-width:900px){
+ .trail-studio-grid,.trail-calendar,.trail-training{grid-template-columns:100%;gap:26px}
+ .trail-tools{grid-template-columns:100%;gap:10px}
+ .trail-tiles{grid-template-columns:1fr 1fr}
+ .trail-copy{max-width:65%}
+ .trail-landscape:before{background:linear-gradient(90deg,#102f26 20%,#102f26d9 48%,transparent 92%)}
+}
+@media(max-width:680px){
+ .kh-home .home-intro{padding:26px 0 20px}
+ .kh-home .home-intro .lead{font-size:.95rem}
+ .trail-forest{width:100%;height:230px;object-position:90% center}
+ .trail-landscape:before{background:linear-gradient(180deg,transparent 105px,#102f26 229px)}
+ .trail-copy{max-width:none;padding:171px 20px 28px}
+ .trail-copy p:not(.trail-motto){font-size:1rem;margin:13px 0 20px}
+ .trail-entry h2{font-size:clamp(1.85rem,8.5vw,3.4rem);margin-top:12px}
+ .trail-brand{font-size:.68rem;letter-spacing:.07em;color:white;text-shadow:0 1px 5px #000}
+ .trail-brand img{width:45px;height:45px}
+ .trail-tiles{gap:16px 10px;padding:14px}
+ .trail-tiles span{padding:7px 0 0;font-size:1rem}
+ .trail-tiles span:after,.trail-gift b{display:none}
+ .trail-tiles img{aspect-ratio:1.42}
+ .trail-gift{display:grid;grid-template-columns:1fr;gap:15px;padding:24px}
+ .trail-gift h3{font-size:1.53rem}
+ .trail-gift img{width:117px;transform:rotate(-2deg)}
+ .trail-label{letter-spacing:.08em}
+ .trail-gallery{padding:10px 1%}
+ .trail-pages{gap:12px}
+ .trail-link{font-size:.94rem;padding:12px}
+ .tj-page .tj-hero{padding-block:36px}
+ .tj-page .tj-hero h1{font-size:2.45rem}
+ .tj-jump .wrap{gap:10px 17px}
+ .trail-tools{margin-top:20px}
+}
+
+
+.trail-shortcut{display:inline-block;margin:12px 0 0 15px;color:#fff4d8;font-weight:650;text-decoration:underline;text-underline-offset:5px;text-shadow:0 1px 5px #102f26}
+.trail-more summary{cursor:pointer;text-decoration:underline;text-underline-offset:5px;padding-block:12px}
+.tj-page .trail-more .screen{max-width:760px;margin:12px auto}
+@media(max-width:1100px){.trail-shortcut{display:block;width:fit-content;margin:19px 0 0}}
