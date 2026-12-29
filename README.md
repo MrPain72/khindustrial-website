@@ -26,8 +26,8 @@ Päivitä etusivut ja KH Tassunjäljet -esittelyt ohjelmiston merkittävien kehi
 
 Molempien esittelysivujen osio `#kalenteri-2027` tarjoaa saman suomenkielisen Ensimmäinen jälki – 2027 -kalenterin (V04, 14 sivua, A4 vaaka).
 
-- [Kotitulostus ja verkkolataus](kh-tassunjaljet/tassunjaljet-2027-fi.pdf)
-- [Häviötön versio](kh-tassunjaljet/tassunjaljet-2027-fi-havioton.pdf)
+- [Kotitulostus ja verkkolataus](kh-tassunjaljet/tassunjaljet-2027-fi.pdf?v=04)
+- [Häviötön versio](kh-tassunjaljet/tassunjaljet-2027-fi-havioton.pdf?v=04)
 
 ## Yhteys
 
