@@ -20,6 +20,15 @@ Sivusto esittelee KH INDUSTRIALin harraste- ja kehityspohjaisia ohjelmistoprojek
 
 Päivitä molemmat kieliversiot rinnakkain. Erota kehitysversiossa käytettävät ja testattavat toiminnot suunnitelluista. Tarkista tilannetieto ennen julkaisua; käytä vain julkaistavaksi hyväksyttyä kuva- ja tekstiaineistoa.
 
+### WEB-PRESENTATION-UPDATE-001 · hyväksytty 30.12.2026
+
+Päivitä etusivut ja KH Tassunjäljet -esittelyt ohjelmiston merkittävien kehitysaskelten yhteydessä. Tarkista molemmilla kielillä toimintokorttien kohteet, mobiilin sisällysluettelo ja kalenterilinkit. Käytä ohjelmistokuvissa vain julkaisuun sopivaa esimerkkiaineistoa.
+
+Molempien esittelysivujen osio `#kalenteri-2027` tarjoaa saman suomenkielisen Ensimmäinen jälki – 2027 -kalenterin (V04, 14 sivua, A4 vaaka).
+
+- [Kotitulostus ja verkkolataus](kh-tassunjaljet/tassunjaljet-2027-fi.pdf)
+- [Häviötön versio](kh-tassunjaljet/tassunjaljet-2027-fi-havioton.pdf)
+
 ## Yhteys
 
 Sovelluspalaute ja tuki: `kimmo@khindustrial.com`
