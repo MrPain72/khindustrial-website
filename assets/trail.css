@@ -138,3 +138,8 @@
 .calendar-pair .trail-link{width:100%}
 #kalenteri-2027 details{margin-top:16px}
 @media(max-width:740px){.calendar-pair{grid-template-columns:100%}}
+
+.trail-paper .lili-story{max-width:44rem;margin:clamp(2rem,5vw,4rem) auto 0;padding:clamp(1.25rem,3vw,2.5rem);border-top:3px solid #295f47;background:#fffaf0;color:#163e35}
+.lili-story h3{margin:0 0 1rem;font:normal clamp(1.65rem,3vw,2.2rem)/1.2 Georgia,serif}
+.lili-story p{font:normal 1.075rem/1.65 Georgia,serif;margin:1em 0}
+.lili-story p:last-child{color:#80462a;margin-bottom:0}
